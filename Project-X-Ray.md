@@ -1,5 +1,3 @@
-## Project X-Ray
-
 Throughout this project's development I will be updating this section with a detailed explanation about the "hard to understand" 
 components implemented here such as NetworkBoundResource class, repository pattern, MVVM, Dagger...
 
